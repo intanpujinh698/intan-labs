@@ -113,3 +113,29 @@
       });
     });
 
+    const consultationForm = document.querySelector("#consultationForm");
+
+    if (consultationForm) {
+      consultationForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const formData = new FormData(consultationForm);
+        const name = formData.get("Nama") || "-";
+        const business = formData.get("Jenis usaha") || "-";
+        const contact = formData.get("Kontak") || "-";
+        const problem = formData.get("Masalah utama") || "-";
+
+        const message = [
+          "Halo Intan Labs, saya ingin konsultasi.",
+          "",
+          `Nama: ${name}`,
+          `Jenis usaha: ${business}`,
+          `Kontak: ${contact}`,
+          `Masalah utama: ${problem}`
+        ].join("\n");
+
+        const whatsappUrl = `https://wa.me/6282398819198?text=${encodeURIComponent(message)}`;
+        window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+      });
+    }
+
