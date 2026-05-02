@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Intan Labs">
+  <rect width="64" height="64" rx="12" fill="#f9f4ec"/>
+  <rect x="7" y="7" width="50" height="50" rx="10" fill="#eef4ed" stroke="#7a5c3e" stroke-width="2"/>
+  <path d="M22 17h20v6h-6v18h6v6H22v-6h6V23h-6z" fill="#7a5c3e"/>
+  <circle cx="44" cy="20" r="4" fill="#c4845a"/>
+</svg>
