@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intan Labs Admin Preview</title>
+  <meta name="description" content="Preview dashboard internal Intan Labs untuk leads, client, subscription, dan support." />
+  <meta name="theme-color" content="#8fad88" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page admin-page">
+    <header class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="index.html" aria-label="Intan Labs">
+          <span class="brand-mark">I</span>
+          <span>Intan Labs</span>
+        </a>
+        <nav class="nav-links" aria-label="Navigasi admin">
+          <a href="index.html">Marketing</a>
+          <a href="app.html">App Preview</a>
+          <a href="admin.html">Admin Preview</a>
+        </nav>
+        <a class="nav-action" href="app.html">Open App</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="product-hero">
+        <div class="container product-hero-grid">
+          <div>
+            <span class="eyebrow">admin.intanlabs.id</span>
+            <h1>Internal command center for Intan Labs</h1>
+            <p class="hero-copy">Preview dashboard internal untuk melihat leads, client UMKM, subscription, feedback, dan pekerjaan support dalam satu tempat.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#adminWorkspace">Open Admin Preview</a>
+              <a class="btn btn-secondary" href="index.html">Back to Website</a>
+            </div>
+          </div>
+
+          <div class="admin-summary">
+            <div class="metric">
+              <strong>24</strong>
+              <span>active leads</span>
+            </div>
+            <div class="metric">
+              <strong>8</strong>
+              <span>trial clients</span>
+            </div>
+            <div class="metric">
+              <strong>3</strong>
+              <span>support tickets</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="adminWorkspace" class="workspace-section">
+        <div class="container app-workspace">
+          <aside class="app-sidebar">
+            <div class="app-brand-mini">
+              <span class="brand-mark">A</span>
+              <div>
+                <strong>Admin Labs</strong>
+                <span>Internal tools</span>
+              </div>
+            </div>
+            <a class="app-menu active" href="#adminWorkspace">Overview</a>
+            <a class="app-menu" href="#adminWorkspace">Leads</a>
+            <a class="app-menu" href="#adminWorkspace">Clients</a>
+            <a class="app-menu" href="#adminWorkspace">Subscriptions</a>
+            <a class="app-menu" href="#adminWorkspace">Support</a>
+          </aside>
+
+          <div class="app-content">
+            <div class="app-toolbar">
+              <div>
+                <span class="eyebrow">Internal overview</span>
+                <h2>Founder dashboard.</h2>
+              </div>
+              <button class="btn btn-warm" type="button">Add Lead</button>
+            </div>
+
+            <div class="dash-cards">
+              <div class="dash-card">
+                <span>MRR projection</span>
+                <strong>Rp7,2jt</strong>
+              </div>
+              <div class="dash-card">
+                <span>Demo requests</span>
+                <strong>14</strong>
+              </div>
+              <div class="dash-card">
+                <span>Conversion</span>
+                <strong>31%</strong>
+              </div>
+            </div>
+
+            <div class="app-grid">
+              <div class="chart-panel">
+                <div class="panel-title">
+                  <span>Lead pipeline</span>
+                  <span>this month</span>
+                </div>
+                <div class="pipeline">
+                  <div><strong>New</strong><span style="width: 92%"></span></div>
+                  <div><strong>Contacted</strong><span style="width: 72%"></span></div>
+                  <div><strong>Demo</strong><span style="width: 48%"></span></div>
+                  <div><strong>Paid</strong><span style="width: 28%"></span></div>
+                </div>
+              </div>
+
+              <div class="list-panel">
+                <div class="panel-title">
+                  <span>Support queue</span>
+                  <span>3</span>
+                </div>
+                <div class="mini-list">
+                  <div class="mini-row">
+                    <span class="mini-icon">BF</span>
+                    <div><strong>Import sparepart</strong><span>BengkelFlow</span></div>
+                  </div>
+                  <div class="mini-row">
+                    <span class="mini-icon">WL</span>
+                    <div><strong>Template kas</strong><span>WarungLedger</span></div>
+                  </div>
+                  <div class="mini-row">
+                    <span class="mini-icon">SM</span>
+                    <div><strong>Stok minus</strong><span>StockMate</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="table-panel">
+              <div class="panel-title">
+                <span>Recent leads</span>
+                <span>WhatsApp source</span>
+              </div>
+              <div class="data-table">
+                <div class="data-row header"><span>Business</span><span>Need</span><span>Stage</span></div>
+                <div class="data-row"><span>Bengkel motor</span><span>servis + stok</span><span>Demo</span></div>
+                <div class="data-row"><span>Kedai makanan</span><span>pembukuan</span><span>Contacted</span></div>
+                <div class="data-row"><span>Retail kecil</span><span>inventory</span><span>New</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

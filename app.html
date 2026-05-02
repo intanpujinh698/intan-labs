@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intan Labs App Preview | BengkelFlow</title>
+  <meta name="description" content="Preview aplikasi SaaS Intan Labs untuk dashboard UMKM, dimulai dari BengkelFlow." />
+  <meta name="theme-color" content="#8fad88" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page app-page">
+    <header class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="index.html" aria-label="Intan Labs">
+          <span class="brand-mark">I</span>
+          <span>Intan Labs</span>
+        </a>
+        <nav class="nav-links" aria-label="Navigasi aplikasi">
+          <a href="index.html">Marketing</a>
+          <a href="app.html">App Preview</a>
+          <a href="admin.html">Admin Preview</a>
+        </nav>
+        <a class="nav-action" href="index.html#contact">Book Demo</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="product-hero">
+        <div class="container product-hero-grid">
+          <div>
+            <span class="eyebrow">app.intanlabs.id</span>
+            <h1>BengkelFlow dashboard for daily workshop operations</h1>
+            <p class="hero-copy">Preview aplikasi SaaS untuk pemilik bengkel: antrean servis, stok sparepart, kas harian, dan pelanggan dalam satu layar yang ringan.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#workspace">Open Preview</a>
+              <a class="btn btn-secondary" href="index.html">Back to Website</a>
+            </div>
+          </div>
+
+          <aside class="login-panel">
+            <span class="eyebrow">Demo login</span>
+            <h2>Masuk ke workspace</h2>
+            <form class="form">
+              <div class="field">
+                <label for="appEmail">Email</label>
+                <input id="appEmail" type="email" value="owner@bengkelflow.id" readonly>
+              </div>
+              <div class="field">
+                <label for="appPassword">Password</label>
+                <input id="appPassword" type="password" value="intanlabs" readonly>
+              </div>
+              <button class="btn btn-warm" type="button">Preview Dashboard</button>
+            </form>
+          </aside>
+        </div>
+      </section>
+
+      <section id="workspace" class="workspace-section">
+        <div class="container app-workspace">
+          <aside class="app-sidebar">
+            <div class="app-brand-mini">
+              <span class="brand-mark">B</span>
+              <div>
+                <strong>BengkelFlow</strong>
+                <span>Workshop OS</span>
+              </div>
+            </div>
+            <a class="app-menu active" href="#workspace">Overview</a>
+            <a class="app-menu" href="#workspace">Antrean Servis</a>
+            <a class="app-menu" href="#workspace">Sparepart</a>
+            <a class="app-menu" href="#workspace">Pelanggan</a>
+            <a class="app-menu" href="#workspace">Laporan</a>
+          </aside>
+
+          <div class="app-content">
+            <div class="app-toolbar">
+              <div>
+                <span class="eyebrow">Today overview</span>
+                <h2>Selamat pagi, Owner Bengkel.</h2>
+              </div>
+              <button class="btn btn-warm" type="button">Tambah Servis</button>
+            </div>
+
+            <div class="dash-cards">
+              <div class="dash-card">
+                <span>Omzet hari ini</span>
+                <strong>Rp4,8jt</strong>
+              </div>
+              <div class="dash-card">
+                <span>Motor antre</span>
+                <strong>11</strong>
+              </div>
+              <div class="dash-card">
+                <span>Servis selesai</span>
+                <strong>18</strong>
+              </div>
+            </div>
+
+            <div class="app-grid">
+              <div class="chart-panel">
+                <div class="panel-title">
+                  <span>Penjualan sparepart</span>
+                  <span>+18%</span>
+                </div>
+                <div class="bars" aria-hidden="true">
+                  <span class="bar" style="height:46%"></span>
+                  <span class="bar" style="height:64%"></span>
+                  <span class="bar" style="height:52%"></span>
+                  <span class="bar" style="height:80%"></span>
+                  <span class="bar" style="height:94%"></span>
+                  <span class="bar" style="height:70%"></span>
+                  <span class="bar" style="height:86%"></span>
+                </div>
+              </div>
+
+              <div class="list-panel">
+                <div class="panel-title">
+                  <span>Antrean aktif</span>
+                  <span>11</span>
+                </div>
+                <div class="mini-list">
+                  <div class="mini-row">
+                    <span class="mini-icon">01</span>
+                    <div><strong>Vario 125</strong><span>ganti oli + rem</span></div>
+                  </div>
+                  <div class="mini-row">
+                    <span class="mini-icon">02</span>
+                    <div><strong>Beat Street</strong><span>service ringan</span></div>
+                  </div>
+                  <div class="mini-row">
+                    <span class="mini-icon">03</span>
+                    <div><strong>NMAX</strong><span>cek aki</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="table-panel">
+              <div class="panel-title">
+                <span>Stok perlu restock</span>
+                <span>7 item</span>
+              </div>
+              <div class="data-table">
+                <div class="data-row header"><span>Item</span><span>Sisa</span><span>Status</span></div>
+                <div class="data-row"><span>Oli matic 0.8L</span><span>4</span><span>Reorder</span></div>
+                <div class="data-row"><span>Busi NGK</span><span>6</span><span>Monitor</span></div>
+                <div class="data-row"><span>Kampas rem</span><span>3</span><span>Reorder</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
